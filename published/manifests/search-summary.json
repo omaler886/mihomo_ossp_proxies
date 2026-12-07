@@ -1,16 +1,28 @@
 {
-  "updated_at": "2026-12-06T10:18:28.173521+00:00",
+  "updated_at": "2026-12-07T11:29:41.771123+00:00",
   "queries_file": "config/search_queries.yaml",
-  "discovered_repo_count": 9,
+  "discovered_repo_count": 15,
   "discovered_source_count": 0,
   "output_repo_file": "published/manifests/search-discovered-repos.txt",
   "output_source_file": "published/manifests/search-discovered-source-urls.txt",
   "repository_search": [
     {
       "query": "clash mihomo subscription in:name,description,readme stars:>10",
-      "total_count": 333,
-      "accepted_count": 5,
+      "total_count": 336,
+      "accepted_count": 8,
       "accepted_repos": [
+        {
+          "full_name": "Au1rxx/free-vpn-subscriptions",
+          "default_branch": "main",
+          "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
+          "stargazers_count": 1216
+        },
+        {
+          "full_name": "0xRadikal/Free-Telegram-Proxy",
+          "default_branch": "main",
+          "html_url": "https://github.com/0xRadikal/Free-Telegram-Proxy",
+          "stargazers_count": 289
+        },
         {
           "full_name": "TelegaVPN/free-vpn-keys",
           "default_branch": "main",
@@ -18,53 +30,59 @@
           "stargazers_count": 42
         },
         {
-          "full_name": "igareck/vpn-configs-for-russia",
-          "default_branch": "main",
-          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
-          "stargazers_count": 9974
-        },
-        {
-          "full_name": "Au1rxx/free-vpn-subscriptions",
-          "default_branch": "main",
-          "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
-          "stargazers_count": 1211
-        },
-        {
-          "full_name": "0xRadikal/Free-Telegram-Proxy",
-          "default_branch": "main",
-          "html_url": "https://github.com/0xRadikal/Free-Telegram-Proxy",
-          "stargazers_count": 287
-        },
-        {
           "full_name": "0xRadikal/Free-v2ray-Configs",
           "default_branch": "main",
           "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
-          "stargazers_count": 974
+          "stargazers_count": 978
+        },
+        {
+          "full_name": "igareck/vpn-configs-for-russia",
+          "default_branch": "main",
+          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
+          "stargazers_count": 10011
+        },
+        {
+          "full_name": "nodesradar/nodesradar-en",
+          "default_branch": "main",
+          "html_url": "https://github.com/nodesradar/nodesradar-en",
+          "stargazers_count": 40
+        },
+        {
+          "full_name": "XVSVTsama/XVSVT-Clash-Config",
+          "default_branch": "MetaCubeX/mihomo/tun",
+          "html_url": "https://github.com/XVSVTsama/XVSVT-Clash-Config",
+          "stargazers_count": 28
+        },
+        {
+          "full_name": "zhuhaiuk/free-nodes",
+          "default_branch": "main",
+          "html_url": "https://github.com/zhuhaiuk/free-nodes",
+          "stargazers_count": 493
         }
       ]
     },
     {
       "query": "v2ray subscribe clash in:name,description,readme stars:>10",
-      "total_count": 108,
-      "accepted_count": 6,
+      "total_count": 107,
+      "accepted_count": 7,
       "accepted_repos": [
-        {
-          "full_name": "igareck/vpn-configs-for-russia",
-          "default_branch": "main",
-          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
-          "stargazers_count": 9974
-        },
         {
           "full_name": "Au1rxx/free-vpn-subscriptions",
           "default_branch": "main",
           "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
-          "stargazers_count": 1211
+          "stargazers_count": 1216
         },
         {
           "full_name": "0xRadikal/Free-v2ray-Configs",
           "default_branch": "main",
           "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
-          "stargazers_count": 974
+          "stargazers_count": 978
+        },
+        {
+          "full_name": "igareck/vpn-configs-for-russia",
+          "default_branch": "main",
+          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
+          "stargazers_count": 10011
         },
         {
           "full_name": "OpenNetCN/clash",
@@ -76,21 +94,33 @@
           "full_name": "NiREvil/vless",
           "default_branch": "main",
           "html_url": "https://github.com/NiREvil/vless",
-          "stargazers_count": 1399
+          "stargazers_count": 1401
         },
         {
-          "full_name": "LeilaoMi/AutoMergePublicNodes-Optimized",
+          "full_name": "yy1588133/proxy-pool",
           "default_branch": "main",
-          "html_url": "https://github.com/LeilaoMi/AutoMergePublicNodes-Optimized",
-          "stargazers_count": 61
+          "html_url": "https://github.com/yy1588133/proxy-pool",
+          "stargazers_count": 68
+        },
+        {
+          "full_name": "mahdibland/V2RayAggregator",
+          "default_branch": "master",
+          "html_url": "https://github.com/mahdibland/V2RayAggregator",
+          "stargazers_count": 4057
         }
       ]
     },
     {
       "query": "proxy pool clash in:name,description,readme stars:>5",
-      "total_count": 487,
+      "total_count": 493,
       "accepted_count": 5,
       "accepted_repos": [
+        {
+          "full_name": "0xRadikal/Free-Telegram-Proxy",
+          "default_branch": "main",
+          "html_url": "https://github.com/0xRadikal/Free-Telegram-Proxy",
+          "stargazers_count": 289
+        },
         {
           "full_name": "TelegaVPN/free-vpn-keys",
           "default_branch": "main",
@@ -98,41 +128,53 @@
           "stargazers_count": 42
         },
         {
-          "full_name": "igareck/vpn-configs-for-russia",
-          "default_branch": "main",
-          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
-          "stargazers_count": 9974
-        },
-        {
-          "full_name": "0xRadikal/Free-Telegram-Proxy",
-          "default_branch": "main",
-          "html_url": "https://github.com/0xRadikal/Free-Telegram-Proxy",
-          "stargazers_count": 287
-        },
-        {
           "full_name": "0xRadikal/Free-v2ray-Configs",
           "default_branch": "main",
           "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
-          "stargazers_count": 974
+          "stargazers_count": 978
         },
         {
-          "full_name": "ProtossBlaster/leapmotor-mate",
+          "full_name": "octoprox/octoprox",
           "default_branch": "main",
-          "html_url": "https://github.com/ProtossBlaster/leapmotor-mate",
-          "stargazers_count": 149
+          "html_url": "https://github.com/octoprox/octoprox",
+          "stargazers_count": 7
+        },
+        {
+          "full_name": "igareck/vpn-configs-for-russia",
+          "default_branch": "main",
+          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
+          "stargazers_count": 10011
         }
       ]
     },
     {
       "query": "mihomo nodes share in:name,description,readme stars:>5",
-      "total_count": 304,
-      "accepted_count": 1,
+      "total_count": 313,
+      "accepted_count": 4,
       "accepted_repos": [
         {
           "full_name": "Au1rxx/free-vpn-subscriptions",
           "default_branch": "main",
           "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
-          "stargazers_count": 1211
+          "stargazers_count": 1216
+        },
+        {
+          "full_name": "lureiny/v2raymg",
+          "default_branch": "master",
+          "html_url": "https://github.com/lureiny/v2raymg",
+          "stargazers_count": 7
+        },
+        {
+          "full_name": "nodesradar/nodesradar-en",
+          "default_branch": "main",
+          "html_url": "https://github.com/nodesradar/nodesradar-en",
+          "stargazers_count": 40
+        },
+        {
+          "full_name": "agentram/ovpn",
+          "default_branch": "main",
+          "html_url": "https://github.com/agentram/ovpn",
+          "stargazers_count": 20
         }
       ]
     }
