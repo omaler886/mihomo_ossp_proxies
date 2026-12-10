@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-09T14:49:24.584781+00:00",
+  "updated_at": "2026-12-10T16:51:59.473290+00:00",
   "seed_repo_files": [
     "config/github_seed_repos.txt",
     "published/manifests/search-discovered-repos.txt"
   ],
   "patterns_file": "config/discovery_patterns.yaml",
-  "discovered_source_count": 360,
+  "discovered_source_count": 379,
   "discovered_sources_file": "published/manifests/discovered-source-urls.txt",
   "repos": [
     {
@@ -43,14 +43,15 @@
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_CA.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_CH.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_CH.yml",
+        "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_CN.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_DE.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_DE.yml",
+        "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_EE.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_FR.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_FR.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_GB.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_GB.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_HK.meta.yml",
-        "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_HK.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_JP.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_JP.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_KR.meta.yml",
@@ -58,7 +59,6 @@
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_RU.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_RU.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_SE.meta.yml",
-        "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_SE.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_SG.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_SG.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_TW.meta.yml",
@@ -116,19 +116,19 @@
           "reason": "content_not_matching"
         },
         {
-          "path": "snippets/nodes_CN.meta.yml",
-          "reason": "content_not_matching"
-        },
-        {
           "path": "snippets/nodes_CN.yml",
           "reason": "content_not_matching"
         },
         {
-          "path": "snippets/nodes_EE.meta.yml",
+          "path": "snippets/nodes_EE.yml",
           "reason": "content_not_matching"
         },
         {
-          "path": "snippets/nodes_EE.yml",
+          "path": "snippets/nodes_HK.yml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "snippets/nodes_SE.yml",
           "reason": "content_not_matching"
         },
         {
@@ -453,7 +453,7 @@
       "ref": "master",
       "tree_truncated": false,
       "candidate_file_count": 53,
-      "accepted_source_count": 30,
+      "accepted_source_count": 31,
       "accepted_sources": [
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
@@ -463,8 +463,11 @@
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_CA.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_CH.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_CH.yml",
+        "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_CN.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_DE.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_DE.yml",
+        "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_EE.meta.yml",
+        "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_EE.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_FR.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_FR.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_GB.meta.yml",
@@ -474,11 +477,9 @@
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_JP.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_JP.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_KR.meta.yml",
-        "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_KR.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_RU.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_RU.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_SE.meta.yml",
-        "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_SE.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_SG.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_SG.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_TW.meta.yml",
@@ -540,19 +541,15 @@
           "reason": "content_not_matching"
         },
         {
-          "path": "snippets/nodes_CN.meta.yml",
-          "reason": "content_not_matching"
-        },
-        {
           "path": "snippets/nodes_CN.yml",
           "reason": "content_not_matching"
         },
         {
-          "path": "snippets/nodes_EE.meta.yml",
+          "path": "snippets/nodes_KR.yml",
           "reason": "content_not_matching"
         },
         {
-          "path": "snippets/nodes_EE.yml",
+          "path": "snippets/nodes_SE.yml",
           "reason": "content_not_matching"
         },
         {
@@ -565,6 +562,10 @@
         },
         {
           "path": "snippets/proxy.yml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "snippets/region.yml",
           "reason": "content_not_matching"
         }
       ]
@@ -640,7 +641,7 @@
       "seed_repo": "0xRadikal/Free-Telegram-Proxy",
       "ref": "main",
       "tree_truncated": false,
-      "candidate_file_count": 72,
+      "candidate_file_count": 74,
       "accepted_source_count": 0,
       "accepted_sources": [],
       "sample_rejections": [
@@ -689,7 +690,15 @@
           "reason": "content_not_matching"
         },
         {
+          "path": "countries/AT.txt",
+          "reason": "content_not_matching"
+        },
+        {
           "path": "countries/AU.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "countries/BD.txt",
           "reason": "content_not_matching"
         },
         {
@@ -715,14 +724,6 @@
         {
           "path": "countries/FI.txt",
           "reason": "content_not_matching"
-        },
-        {
-          "path": "countries/FR.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "countries/GB.txt",
-          "reason": "content_not_matching"
         }
       ]
     },
@@ -731,7 +732,7 @@
       "ref": "main",
       "tree_truncated": false,
       "candidate_file_count": 120,
-      "accepted_source_count": 69,
+      "accepted_source_count": 68,
       "accepted_sources": [
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0001.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/all-verified/clash-0002.yaml",
@@ -744,11 +745,13 @@
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-AE.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-AT.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-AU.yaml",
+        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-BG.yaml",
+        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-BR.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-CA.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-CH.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-DE.yaml",
+        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-EE.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-ES.yaml",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-FI.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-FR.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-GB.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-HK.yaml",
@@ -757,11 +760,11 @@
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-IT.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-JP.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-KR.yaml",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-LT.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-MD.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-NL.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-PL.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-RS.yaml",
+        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-RU.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-SE.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-SG.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-TH.yaml",
@@ -769,17 +772,18 @@
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-TW.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-US.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-VN.yaml",
+        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/clash-ZA.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-AE.txt",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-AU.txt",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-ES.txt",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-FI.txt",
+        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-BG.txt",
+        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-BR.txt",
+        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-EE.txt",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-HR.txt",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-IN.txt",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-LT.txt",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-MD.txt",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-RS.txt",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-SE.txt",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-TH.txt",
+        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-TR.txt",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/by-country/v2ray-base64-VN.txt",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/AE/clash-0001.yaml",
@@ -788,20 +792,16 @@
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/AT/clash-0001.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/AU/clash-0001.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/AU/v2ray-base64-0001.txt",
+        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/AZ/clash-0001.yaml",
+        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/AZ/v2ray-base64-0001.txt",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/BG/clash-0001.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/BR/clash-0001.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/BR/v2ray-base64-0001.txt",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/CA/clash-0001.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/CH/clash-0001.yaml",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/CN/clash-0001.yaml",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/CN/v2ray-base64-0001.txt",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/CO/clash-0001.yaml",
         "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/CO/v2ray-base64-0001.txt",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/CZ/clash-0001.yaml",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/CZ/v2ray-base64-0001.txt",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/DE/clash-0001.yaml",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/EE/clash-0001.yaml",
-        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/ES/clash-0001.yaml"
+        "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/country/DE/clash-0001.yaml"
       ],
       "sample_rejections": [
         {
@@ -887,48 +887,6 @@
       ]
     },
     {
-      "seed_repo": "rtwo2/FastNodes",
-      "ref": "main",
-      "tree_truncated": false,
-      "candidate_file_count": 8,
-      "accepted_source_count": 0,
-      "accepted_sources": [],
-      "sample_rejections": [
-        {
-          "path": "DATA-TERMS.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "README.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/EDGE-WORKER-CONTRACT.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/FASTNODES-SOFTWARE-MANUAL.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/PRODUCTION-REVIEW-2026-11-29.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/PRODUCTION-REVIEW-2026-12-01.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/REPOSITORY-OPERATIONS.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/SOURCE-LIST-MAINTENANCE.md",
-          "reason": "content_not_matching"
-        }
-      ]
-    },
-    {
       "seed_repo": "TelegaVPN/free-vpn-keys",
       "ref": "main",
       "tree_truncated": false,
@@ -994,6 +952,124 @@
         },
         {
           "path": "sub/v2raytun/ru-whitelist.txt",
+          "reason": "content_not_matching"
+        }
+      ]
+    },
+    {
+      "seed_repo": "junjun266/FreeProxyGo",
+      "ref": "main",
+      "tree_truncated": false,
+      "candidate_file_count": 2,
+      "accepted_source_count": 0,
+      "accepted_sources": [],
+      "sample_rejections": [
+        {
+          "path": "READEME.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "README.md",
+          "reason": "content_not_matching"
+        }
+      ]
+    },
+    {
+      "seed_repo": "0xRadikal/Free-v2ray-Configs",
+      "ref": "main",
+      "tree_truncated": false,
+      "candidate_file_count": 106,
+      "accepted_source_count": 9,
+      "accepted_sources": [
+        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/clash.yaml",
+        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/archive/all_broken_base64.txt",
+        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/archive/heavy_broken_base64.txt",
+        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/clash.yaml",
+        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/google/clash.yaml",
+        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/heavy/clash.yaml",
+        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/light/clash.yaml",
+        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/secure/clash.yaml",
+        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/clash.yaml"
+      ],
+      "sample_rejections": [
+        {
+          "path": "ACCESSIBILITY.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "CODE_OF_CONDUCT.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Australia.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Austria.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Belarus.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Brazil.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Bulgaria.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Canada.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Chile.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Croatia.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Estonia.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Finland.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/France.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Germany.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Hong_Kong.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/India.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Iran.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Ireland.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "Countries/Italy.txt",
           "reason": "content_not_matching"
         }
       ]
@@ -1110,25 +1186,62 @@
       ]
     },
     {
-      "seed_repo": "0xRadikal/Free-v2ray-Configs",
+      "seed_repo": "libnyanpasu/clash-nyanpasu",
       "ref": "main",
       "tree_truncated": false,
-      "candidate_file_count": 112,
-      "accepted_source_count": 9,
+      "candidate_file_count": 120,
+      "accepted_source_count": 6,
       "accepted_sources": [
-        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/all/clash.yaml",
-        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/archive/all_broken_base64.txt",
-        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/archive/heavy_broken_base64.txt",
-        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/clash.yaml",
-        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/google/clash.yaml",
-        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/heavy/clash.yaml",
-        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/light/clash.yaml",
-        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/secure/clash.yaml",
-        "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/verified/clash.yaml"
+        "https://raw.githubusercontent.com/libnyanpasu/clash-nyanpasu/main/backend/nyanpasu-config/src/runtime/executor/tests/fixtures/parity_merged_expected.yaml",
+        "https://raw.githubusercontent.com/libnyanpasu/clash-nyanpasu/main/backend/nyanpasu-config/src/runtime/executor/tests/fixtures/parity_single_expected.yaml",
+        "https://raw.githubusercontent.com/libnyanpasu/clash-nyanpasu/main/backend/nyanpasu-config/src/runtime/executor/tests/fixtures/sub_a.yaml",
+        "https://raw.githubusercontent.com/libnyanpasu/clash-nyanpasu/main/backend/nyanpasu-config/src/runtime/executor/tests/fixtures/sub_b.yaml",
+        "https://raw.githubusercontent.com/libnyanpasu/clash-nyanpasu/main/backend/nyanpasu-profile-transform/src/runtime_builder/fixtures/golden/composition_global_chain.yaml",
+        "https://raw.githubusercontent.com/libnyanpasu/clash-nyanpasu/main/backend/tauri/tests/sample_clash_config.yaml"
       ],
       "sample_rejections": [
         {
-          "path": "ACCESSIBILITY.md",
+          "path": ".agents/skills/m3-expressive-ui/SKILL.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".agents/skills/m3-expressive-ui/references/android17-and-adaptive.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".agents/skills/m3-expressive-ui/references/components.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".agents/skills/m3-expressive-ui/references/nyanpasu-web-mapping.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".agents/skills/m3-expressive-ui/references/tokens.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".agents/skills/modern-web-guidance/NOTICE.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".agents/skills/modern-web-guidance/SKILL.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".plumber.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".serena/project.yml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "AGENTS.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "CLAUDE.md",
           "reason": "content_not_matching"
         },
         {
@@ -1136,196 +1249,89 @@
           "reason": "content_not_matching"
         },
         {
+          "path": "CODE_OF_CONDUCT_zh.md",
+          "reason": "content_not_matching"
+        },
+        {
           "path": "CONTRIBUTING.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "Countries/Australia.txt",
+          "path": "README.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "Countries/Austria.txt",
+          "path": "UPDATELOG.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "Countries/Brazil.txt",
+          "path": "backend/fake-core/DESIGN.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "Countries/Bulgaria.txt",
+          "path": "backend/fake-core/README.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "Countries/Canada.txt",
+          "path": "backend/nyanpasu-config/src/runtime/executor/tests/fixtures/build_groups.yaml",
           "reason": "content_not_matching"
         },
         {
-          "path": "Countries/China.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "Countries/Croatia.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "Countries/Cyprus.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "Countries/Estonia.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "Countries/Finland.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "Countries/France.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "Countries/Germany.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "Countries/Hong_Kong.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "Countries/Hungary.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "Countries/India.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "Countries/Iran.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "Countries/Ireland.txt",
+          "path": "backend/nyanpasu-config/src/runtime/executor/tests/fixtures/global_fix.yaml",
           "reason": "content_not_matching"
         }
       ]
     },
     {
-      "seed_repo": "zhulinghuanyu/Subscribe",
+      "seed_repo": "OpenNetCN/clash",
       "ref": "main",
       "tree_truncated": false,
-      "candidate_file_count": 5,
-      "accepted_source_count": 1,
-      "accepted_sources": [
-        "https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/main/clash.yaml"
-      ],
+      "candidate_file_count": 2,
+      "accepted_source_count": 0,
+      "accepted_sources": [],
       "sample_rejections": [
         {
           "path": "README.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "links.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "requirements.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "v2ray.txt",
+          "path": "daily-news.md",
           "reason": "content_not_matching"
         }
       ]
     },
     {
-      "seed_repo": "ermaozi/get_subscribe",
+      "seed_repo": "NiREvil/vless",
       "ref": "main",
-      "tree_truncated": false,
-      "candidate_file_count": 10,
-      "accepted_source_count": 4,
-      "accepted_sources": [
-        "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/clash.yml",
-        "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/reachable/clash.yml",
-        "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/unreachable/clash.yml",
-        "https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/untested/clash.yml"
-      ],
-      "sample_rejections": [
-        {
-          "path": "README.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "requirements.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "subscribe/reachable/v2ray.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "subscribe/unreachable/v2ray.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "subscribe/untested/v2ray.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "subscribe/v2ray.txt",
-          "reason": "content_not_matching"
-        }
-      ]
-    },
-    {
-      "seed_repo": "yy1588133/proxy-pool",
-      "ref": "main",
-      "tree_truncated": false,
-      "candidate_file_count": 3,
-      "accepted_source_count": 1,
-      "accepted_sources": [
-        "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/clash.yaml"
-      ],
-      "sample_rejections": [
-        {
-          "path": "README.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "v2ray.txt",
-          "reason": "content_not_matching"
-        }
-      ]
-    },
-    {
-      "seed_repo": "mahdibland/V2RayAggregator",
-      "ref": "master",
       "tree_truncated": false,
       "candidate_file_count": 120,
-      "accepted_source_count": 3,
+      "accepted_source_count": 5,
       "accepted_sources": [
-        "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity.yml",
-        "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/airport_merge_base64.txt",
-        "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge_yaml.yml"
+        "https://raw.githubusercontent.com/NiREvil/vless/main/edge/assets/clash-11.yaml",
+        "https://raw.githubusercontent.com/NiREvil/vless/main/edge/assets/clash-12.yml",
+        "https://raw.githubusercontent.com/NiREvil/vless/main/sub/cf-for-pattng.txt",
+        "https://raw.githubusercontent.com/NiREvil/vless/main/sub/clash-meta-wg.yml",
+        "https://raw.githubusercontent.com/NiREvil/vless/main/sub/clash-meta.yml"
       ],
       "sample_rejections": [
         {
-          "path": "Eternity.txt",
+          "path": "DNS over HTTPS/Azadi-DNS/README.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "EternityAir.txt",
+          "path": "DNS over HTTPS/README.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "EternityAir.yml",
+          "path": "DNS over HTTPS/any DNS-over-HTTPS server you want.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "LogInfo.txt",
+          "path": "DNS over HTTPS/public-resolvers.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "LogInfoAir.txt",
+          "path": "ESET-CODES.md",
           "reason": "content_not_matching"
         },
         {
@@ -1333,74 +1339,86 @@
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/airport_merge_yaml.yml",
+          "path": "boringtun-boringtun-cli-0.5.2/README.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/airport_sub_merge.txt",
+          "path": "edge/SCAN/README.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/list/00.txt",
+          "path": "edge/assets/Cloudflare_IP_ranges_by_country.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/list/12.txt",
+          "path": "edge/assets/CodeBeautify.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/list/13.txt",
+          "path": "edge/assets/Languages.yml",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/list/14.txt",
+          "path": "edge/assets/clash-meta-wg-template.yml",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/list/15.txt",
+          "path": "edge/assets/p-all.txt",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/list/17.txt",
+          "path": "edge/requirements.txt",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/list/18.txt",
+          "path": "edge/waste/Preprocessor.yml",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/list/20.txt",
+          "path": "edge/waste/README-V9.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/list/24.txt",
+          "path": "edge/waste/husi-wg.txt",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/list/27.txt",
+          "path": "edge/waste/proxyip-tester.yml",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/list/32.txt",
+          "path": "real address generator/README.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "sub/list/36.txt",
+          "path": "sub/Cf-ip-bpb.txt",
           "reason": "content_not_matching"
         }
       ]
     },
     {
-      "seed_repo": "DaBao-Lee/V2RayN-NodeShare",
+      "seed_repo": "passionsu-su/free-nodes",
       "ref": "main",
       "tree_truncated": false,
-      "candidate_file_count": 9,
-      "accepted_source_count": 4,
+      "candidate_file_count": 45,
+      "accepted_source_count": 16,
       "accepted_sources": [
-        "https://raw.githubusercontent.com/DaBao-Lee/V2RayN-NodeShare/main/nodes_output/mibei77_1_2026%E5%B9%B412%E6%9C%8809%E6%97%A5%E5%85%8D%E8%B4%B9%E7%B2%BE%E9%80%89%E8%8A%82%E7%82%B9227%E6%9D%A1_%E5%8F%AF%E7%9C%8B1080P_4K%E8%A7%86%E9%A2%91_v2ray_clash_%E5%B0%8F%E7%81%AB%E7%AE%AD_clash.yaml",
-        "https://raw.githubusercontent.com/DaBao-Lee/V2RayN-NodeShare/main/nodes_output/mibei77_2_2026%E5%B9%B412%E6%9C%8808%E6%97%A5%E5%85%8D%E8%B4%B9%E7%B2%BE%E9%80%89%E8%8A%82%E7%82%B9168%E6%9D%A1_%E5%8F%AF%E7%9C%8B1080P_4K%E8%A7%86%E9%A2%91_v2ray_clash_%E5%B0%8F%E7%81%AB%E7%AE%AD_clash.yaml",
-        "https://raw.githubusercontent.com/DaBao-Lee/V2RayN-NodeShare/main/nodes_output/yudou789_1_2026%E5%B9%B412%E6%9C%8809%E6%97%A5%E5%85%8D%E8%B4%B9%E7%B2%BE%E9%80%89%E8%8A%82%E7%82%B9249%E6%9D%A1_%E5%8F%AF%E7%9C%8B1080P_4K%E8%A7%86%E9%A2%91_v2ray_clash_%E5%B0%8F%E7%81%AB%E7%AE%AD_clash.yaml",
-        "https://raw.githubusercontent.com/DaBao-Lee/V2RayN-NodeShare/main/nodes_output/yudou789_2_2026%E5%B9%B412%E6%9C%8808%E6%97%A5%E5%85%8D%E8%B4%B9%E7%B2%BE%E9%80%89%E8%8A%82%E7%82%B9193%E6%9D%A1_%E5%8F%AF%E7%9C%8B1080P_4K%E8%A7%86%E9%A2%91_v2ray_clash_%E5%B0%8F%E7%81%AB%E7%AE%AD_clash.yaml"
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/all.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/cfw-nodes.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/cfw.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/cn.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/fast.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clashmi/clashmi.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/eu.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/hk.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/jp.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/kr.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/other.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/sg.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/tw.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/clash/us.yaml",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/region/kr.txt",
+        "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/stash/stash.yaml"
       ],
       "sample_rejections": [
         {
@@ -1408,19 +1426,233 @@
           "reason": "content_not_matching"
         },
         {
-          "path": "nodes_output/mibei77_1_2026年12月09日免费精选节点227条_可看1080P_4K视频_v2ray_clash_小火箭_v2ray.txt",
+          "path": "clash/cfw-rules/apple.yaml",
           "reason": "content_not_matching"
         },
         {
-          "path": "nodes_output/mibei77_2_2026年12月08日免费精选节点168条_可看1080P_4K视频_v2ray_clash_小火箭_v2ray.txt",
+          "path": "clash/cfw-rules/claude.yaml",
           "reason": "content_not_matching"
         },
         {
-          "path": "nodes_output/yudou789_1_2026年12月09日免费精选节点249条_可看1080P_4K视频_v2ray_clash_小火箭_v2ray.txt",
+          "path": "clash/cfw-rules/gemini.yaml",
           "reason": "content_not_matching"
         },
         {
-          "path": "nodes_output/yudou789_2_2026年12月08日免费精选节点193条_可看1080P_4K视频_v2ray_clash_小火箭_v2ray.txt",
+          "path": "clash/cfw-rules/github.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "clash/cfw-rules/google.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "clash/cfw-rules/microsoft.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "clash/cfw-rules/netflix.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "clash/cfw-rules/openai.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "clash/cfw-rules/steam.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "clash/cfw-rules/telegram.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "clash/cfw-rules/tiktok.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "clash/cfw-rules/youtube.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "clash/meta-speed.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "clash/meta.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "quantumultx/qx.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "region/eu.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "region/hk.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "region/jp.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "region/other.txt",
+          "reason": "content_not_matching"
+        }
+      ]
+    },
+    {
+      "seed_repo": "VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
+      "ref": "main",
+      "tree_truncated": false,
+      "candidate_file_count": 14,
+      "accepted_source_count": 1,
+      "accepted_sources": [
+        "https://raw.githubusercontent.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy/main/combine/clash.config.yaml"
+      ],
+      "sample_rejections": [
+        {
+          "path": "README.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "clash中文版.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "combine/blacklists.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "combine/clash.config.template.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "combine/clashsub.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "combine/health.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "combine/v2ray.config.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "combine/v2raysub.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/maintenance.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/subscription-discovery.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "requirements.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "v2ray.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "v2ray中文版.md",
+          "reason": "content_not_matching"
+        }
+      ]
+    },
+    {
+      "seed_repo": "BlankNetworks/OPNSenseBlankVPN",
+      "ref": "main",
+      "tree_truncated": false,
+      "candidate_file_count": 23,
+      "accepted_source_count": 0,
+      "accepted_sources": [],
+      "sample_rejections": [
+        {
+          "path": "AGENTS.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "CORE_UPDATES.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "PROXY_SUPPORT.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "README.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "README.zh-CN.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "RELEASE_NOTES.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "THIRD_PARTY.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "VALIDATION.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "data/apple-rules/rules.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "data/china-rules/NOTICE.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "data/google-rules/rules.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "data/netflix-rules/NOTICE.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "data/netflix-rules/source.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "data/streaming-lists/README.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "data/streaming-lists/british-streaming.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "data/streaming-lists/netflix.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "data/streaming-lists/usa-streaming.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "data/youtube-rules/NOTICE.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "data/youtube-rules/source.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/OPNSENSE_PLUGIN_PR_READINESS.md",
           "reason": "content_not_matching"
         }
       ]
