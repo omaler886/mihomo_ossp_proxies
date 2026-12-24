@@ -1,63 +1,57 @@
 {
-  "updated_at": "2026-12-23T08:44:37.503245+00:00",
+  "updated_at": "2026-12-24T08:47:53.825160+00:00",
   "queries_file": "config/search_queries.yaml",
   "discovered_repo_count": 11,
-  "discovered_source_count": 0,
+  "discovered_source_count": 9,
   "output_repo_file": "published/manifests/search-discovered-repos.txt",
   "output_source_file": "published/manifests/search-discovered-source-urls.txt",
   "repository_search": [
     {
       "query": "clash mihomo subscription in:name,description,readme stars:>10",
-      "total_count": 374,
-      "accepted_count": 7,
+      "total_count": 379,
+      "accepted_count": 6,
       "accepted_repos": [
+        {
+          "full_name": "Au1rxx/free-vpn-subscriptions",
+          "default_branch": "main",
+          "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
+          "stargazers_count": 1343
+        },
         {
           "full_name": "0xRadikal/Free-Telegram-Proxy",
           "default_branch": "main",
           "html_url": "https://github.com/0xRadikal/Free-Telegram-Proxy",
-          "stargazers_count": 299
+          "stargazers_count": 300
         },
         {
           "full_name": "0xRadikal/Free-v2ray-Configs",
           "default_branch": "main",
           "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
-          "stargazers_count": 1026
-        },
-        {
-          "full_name": "Au1rxx/free-vpn-subscriptions",
-          "default_branch": "main",
-          "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
-          "stargazers_count": 1335
-        },
-        {
-          "full_name": "igareck/vpn-configs-for-russia",
-          "default_branch": "main",
-          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
-          "stargazers_count": 10152
-        },
-        {
-          "full_name": "splatedk-web/vless-splate-configs-country",
-          "default_branch": "main",
-          "html_url": "https://github.com/splatedk-web/vless-splate-configs-country",
-          "stargazers_count": 22
-        },
-        {
-          "full_name": "looomix/Node-Configs",
-          "default_branch": "main",
-          "html_url": "https://github.com/looomix/Node-Configs",
-          "stargazers_count": 38
+          "stargazers_count": 1033
         },
         {
           "full_name": "OpenNetCN/clash",
           "default_branch": "main",
           "html_url": "https://github.com/OpenNetCN/clash",
-          "stargazers_count": 695
+          "stargazers_count": 699
+        },
+        {
+          "full_name": "igareck/vpn-configs-for-russia",
+          "default_branch": "main",
+          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
+          "stargazers_count": 10157
+        },
+        {
+          "full_name": "sunmiao4458/free-proxy-airport",
+          "default_branch": "main",
+          "html_url": "https://github.com/sunmiao4458/free-proxy-airport",
+          "stargazers_count": 736
         }
       ]
     },
     {
       "query": "v2ray subscribe clash in:name,description,readme stars:>10",
-      "total_count": 110,
+      "total_count": 111,
       "accepted_count": 7,
       "accepted_repos": [
         {
@@ -67,96 +61,84 @@
           "stargazers_count": 15
         },
         {
-          "full_name": "0xRadikal/Free-v2ray-Configs",
-          "default_branch": "main",
-          "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
-          "stargazers_count": 1026
-        },
-        {
           "full_name": "Au1rxx/free-vpn-subscriptions",
           "default_branch": "main",
           "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
-          "stargazers_count": 1335
+          "stargazers_count": 1343
         },
         {
-          "full_name": "igareck/vpn-configs-for-russia",
+          "full_name": "0xRadikal/Free-v2ray-Configs",
           "default_branch": "main",
-          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
-          "stargazers_count": 10152
-        },
-        {
-          "full_name": "looomix/Node-Configs",
-          "default_branch": "main",
-          "html_url": "https://github.com/looomix/Node-Configs",
-          "stargazers_count": 38
+          "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
+          "stargazers_count": 1033
         },
         {
           "full_name": "OpenNetCN/clash",
           "default_branch": "main",
           "html_url": "https://github.com/OpenNetCN/clash",
-          "stargazers_count": 695
-        },
-        {
-          "full_name": "mahdibland/V2RayAggregator",
-          "default_branch": "master",
-          "html_url": "https://github.com/mahdibland/V2RayAggregator",
-          "stargazers_count": 4065
-        }
-      ]
-    },
-    {
-      "query": "proxy pool clash in:name,description,readme stars:>5",
-      "total_count": 537,
-      "accepted_count": 3,
-      "accepted_repos": [
-        {
-          "full_name": "0xRadikal/Free-Telegram-Proxy",
-          "default_branch": "main",
-          "html_url": "https://github.com/0xRadikal/Free-Telegram-Proxy",
-          "stargazers_count": 299
-        },
-        {
-          "full_name": "0xRadikal/Free-v2ray-Configs",
-          "default_branch": "main",
-          "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
-          "stargazers_count": 1026
+          "stargazers_count": 699
         },
         {
           "full_name": "igareck/vpn-configs-for-russia",
           "default_branch": "main",
           "html_url": "https://github.com/igareck/vpn-configs-for-russia",
-          "stargazers_count": 10152
+          "stargazers_count": 10157
+        },
+        {
+          "full_name": "mahdibland/V2RayAggregator",
+          "default_branch": "master",
+          "html_url": "https://github.com/mahdibland/V2RayAggregator",
+          "stargazers_count": 4066
+        },
+        {
+          "full_name": "yy1588133/proxy-pool",
+          "default_branch": "main",
+          "html_url": "https://github.com/yy1588133/proxy-pool",
+          "stargazers_count": 87
+        }
+      ]
+    },
+    {
+      "query": "proxy pool clash in:name,description,readme stars:>5",
+      "total_count": 545,
+      "accepted_count": 2,
+      "accepted_repos": [
+        {
+          "full_name": "0xRadikal/Free-Telegram-Proxy",
+          "default_branch": "main",
+          "html_url": "https://github.com/0xRadikal/Free-Telegram-Proxy",
+          "stargazers_count": 300
+        },
+        {
+          "full_name": "0xRadikal/Free-v2ray-Configs",
+          "default_branch": "main",
+          "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
+          "stargazers_count": 1033
         }
       ]
     },
     {
       "query": "mihomo nodes share in:name,description,readme stars:>5",
-      "total_count": 352,
-      "accepted_count": 4,
+      "total_count": 357,
+      "accepted_count": 3,
       "accepted_repos": [
-        {
-          "full_name": "OSSDrop/OSSDrop",
-          "default_branch": "main",
-          "html_url": "https://github.com/OSSDrop/OSSDrop",
-          "stargazers_count": 115
-        },
         {
           "full_name": "Au1rxx/free-vpn-subscriptions",
           "default_branch": "main",
           "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
-          "stargazers_count": 1335
+          "stargazers_count": 1343
         },
         {
-          "full_name": "looomix/Node-Configs",
+          "full_name": "Richard-Zhang1019/Crossbow",
           "default_branch": "main",
-          "html_url": "https://github.com/looomix/Node-Configs",
-          "stargazers_count": 38
+          "html_url": "https://github.com/Richard-Zhang1019/Crossbow",
+          "stargazers_count": 293
         },
         {
-          "full_name": "Medium1992/mihomo-proxy-ros",
+          "full_name": "DavidVoitenko/proxy-workbench",
           "default_branch": "main",
-          "html_url": "https://github.com/Medium1992/mihomo-proxy-ros",
-          "stargazers_count": 157
+          "html_url": "https://github.com/DavidVoitenko/proxy-workbench",
+          "stargazers_count": 26
         }
       ]
     }
@@ -164,10 +146,70 @@
   "code_search": [
     {
       "query": "\"proxies:\" \"type: vless\" extension:yaml",
-      "total_count": 0,
-      "accepted_count": 0,
-      "accepted_sources": [],
-      "error": "HTTP Error 429: Too Many Requests"
+      "total_count": 7648,
+      "accepted_count": 10,
+      "accepted_sources": [
+        {
+          "full_name": "changfengoss/pub",
+          "path": "20251226/goop233.yaml",
+          "raw_url": "https://raw.githubusercontent.com/changfengoss/pub/main/20251226/goop233.yaml",
+          "html_url": "https://github.com/changfengoss/pub/blob/1d5bc09b46076fdbfe2aa3611eb383d0d331ee60/20251226/goop233.yaml"
+        },
+        {
+          "full_name": "changfengoss/pub",
+          "path": "20251226/z8ejep6.yaml",
+          "raw_url": "https://raw.githubusercontent.com/changfengoss/pub/main/20251226/z8ejep6.yaml",
+          "html_url": "https://github.com/changfengoss/pub/blob/1d5bc09b46076fdbfe2aa3611eb383d0d331ee60/20251226/z8ejep6.yaml"
+        },
+        {
+          "full_name": "go4sharing/sub",
+          "path": "2026/01-29.yaml",
+          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/01-29.yaml",
+          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/01-29.yaml"
+        },
+        {
+          "full_name": "go4sharing/sub",
+          "path": "2026/10-25.yaml",
+          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/10-25.yaml",
+          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/10-25.yaml"
+        },
+        {
+          "full_name": "go4sharing/sub",
+          "path": "2026/01-25.yaml",
+          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/01-25.yaml",
+          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/01-25.yaml"
+        },
+        {
+          "full_name": "go4sharing/sub",
+          "path": "2026/10-06.yaml",
+          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/10-06.yaml",
+          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/10-06.yaml"
+        },
+        {
+          "full_name": "go4sharing/sub",
+          "path": "2026/10-18.yaml",
+          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/10-18.yaml",
+          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/10-18.yaml"
+        },
+        {
+          "full_name": "dalazhi/v2ray",
+          "path": "dalazhi1.yaml",
+          "raw_url": "https://raw.githubusercontent.com/dalazhi/v2ray/main/dalazhi1.yaml",
+          "html_url": "https://github.com/dalazhi/v2ray/blob/b7023391076caf8fd63f428f62e40ea8c2824a16/dalazhi1.yaml"
+        },
+        {
+          "full_name": "go4sharing/sub",
+          "path": "2026/01-10.yaml",
+          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/01-10.yaml",
+          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/01-10.yaml"
+        },
+        {
+          "full_name": "ASTRACAT2022/VPN-FREE-astra.net-V1",
+          "path": "baseCrsah.yaml",
+          "raw_url": "https://raw.githubusercontent.com/ASTRACAT2022/VPN-FREE-astra.net-V1/main/baseCrsah.yaml",
+          "html_url": "https://github.com/ASTRACAT2022/VPN-FREE-astra.net-V1/blob/d8936f8e894e39eb2ea1f2a3c019ba9a8b2da922/baseCrsah.yaml"
+        }
+      ]
     },
     {
       "query": "\"proxies:\" \"type: vmess\" extension:yaml",
