@@ -1,22 +1,16 @@
 {
-  "updated_at": "2026-12-25T08:58:07.825230+00:00",
+  "updated_at": "2026-12-26T08:37:04.998721+00:00",
   "queries_file": "config/search_queries.yaml",
-  "discovered_repo_count": 8,
-  "discovered_source_count": 12,
+  "discovered_repo_count": 13,
+  "discovered_source_count": 0,
   "output_repo_file": "published/manifests/search-discovered-repos.txt",
   "output_source_file": "published/manifests/search-discovered-source-urls.txt",
   "repository_search": [
     {
       "query": "clash mihomo subscription in:name,description,readme stars:>10",
-      "total_count": 382,
-      "accepted_count": 5,
+      "total_count": 385,
+      "accepted_count": 9,
       "accepted_repos": [
-        {
-          "full_name": "zhuhaiuk/free-nodes",
-          "default_branch": "main",
-          "html_url": "https://github.com/zhuhaiuk/free-nodes",
-          "stargazers_count": 604
-        },
         {
           "full_name": "0xRadikal/Free-Telegram-Proxy",
           "default_branch": "main",
@@ -24,30 +18,84 @@
           "stargazers_count": 300
         },
         {
-          "full_name": "igareck/vpn-configs-for-russia",
+          "full_name": "Aethersailor/Custom_OpenClash_Rules",
           "default_branch": "main",
-          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
-          "stargazers_count": 10167
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+          "stargazers_count": 6955
         },
         {
-          "full_name": "0xRadikal/Free-v2ray-Configs",
+          "full_name": "daitcl/mihomo",
           "default_branch": "main",
-          "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
-          "stargazers_count": 1036
+          "html_url": "https://github.com/daitcl/mihomo",
+          "stargazers_count": 178
         },
         {
           "full_name": "Au1rxx/free-vpn-subscriptions",
           "default_branch": "main",
           "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
-          "stargazers_count": 1346
+          "stargazers_count": 1354
+        },
+        {
+          "full_name": "CatFeth/mihomo-templates",
+          "default_branch": "main",
+          "html_url": "https://github.com/CatFeth/mihomo-templates",
+          "stargazers_count": 24
+        },
+        {
+          "full_name": "0xRadikal/Free-v2ray-Configs",
+          "default_branch": "main",
+          "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
+          "stargazers_count": 1042
+        },
+        {
+          "full_name": "OpenNetCN/clash",
+          "default_branch": "main",
+          "html_url": "https://github.com/OpenNetCN/clash",
+          "stargazers_count": 702
+        },
+        {
+          "full_name": "igareck/vpn-configs-for-russia",
+          "default_branch": "main",
+          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
+          "stargazers_count": 10180
+        },
+        {
+          "full_name": "splatedk-web/vless-splate-configs-country",
+          "default_branch": "main",
+          "html_url": "https://github.com/splatedk-web/vless-splate-configs-country",
+          "stargazers_count": 22
         }
       ]
     },
     {
       "query": "v2ray subscribe clash in:name,description,readme stars:>10",
-      "total_count": 112,
-      "accepted_count": 6,
+      "total_count": 111,
+      "accepted_count": 7,
       "accepted_repos": [
+        {
+          "full_name": "Au1rxx/free-vpn-subscriptions",
+          "default_branch": "main",
+          "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
+          "stargazers_count": 1354
+        },
+        {
+          "full_name": "0xRadikal/Free-v2ray-Configs",
+          "default_branch": "main",
+          "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
+          "stargazers_count": 1042
+        },
+        {
+          "full_name": "OpenNetCN/clash",
+          "default_branch": "main",
+          "html_url": "https://github.com/OpenNetCN/clash",
+          "stargazers_count": 702
+        },
+        {
+          "full_name": "igareck/vpn-configs-for-russia",
+          "default_branch": "main",
+          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
+          "stargazers_count": 10180
+        },
         {
           "full_name": "zhulinghuanyu/Subscribe",
           "default_branch": "main",
@@ -55,41 +103,23 @@
           "stargazers_count": 15
         },
         {
-          "full_name": "igareck/vpn-configs-for-russia",
+          "full_name": "NiREvil/vless",
           "default_branch": "main",
-          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
-          "stargazers_count": 10167
-        },
-        {
-          "full_name": "0xRadikal/Free-v2ray-Configs",
-          "default_branch": "main",
-          "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
-          "stargazers_count": 1036
-        },
-        {
-          "full_name": "Au1rxx/free-vpn-subscriptions",
-          "default_branch": "main",
-          "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
-          "stargazers_count": 1346
-        },
-        {
-          "full_name": "OpenNetCN/clash",
-          "default_branch": "main",
-          "html_url": "https://github.com/OpenNetCN/clash",
-          "stargazers_count": 701
+          "html_url": "https://github.com/NiREvil/vless",
+          "stargazers_count": 1407
         },
         {
           "full_name": "yy1588133/proxy-pool",
           "default_branch": "main",
           "html_url": "https://github.com/yy1588133/proxy-pool",
-          "stargazers_count": 87
+          "stargazers_count": 88
         }
       ]
     },
     {
       "query": "proxy pool clash in:name,description,readme stars:>5",
-      "total_count": 549,
-      "accepted_count": 2,
+      "total_count": 553,
+      "accepted_count": 4,
       "accepted_repos": [
         {
           "full_name": "0xRadikal/Free-Telegram-Proxy",
@@ -98,23 +128,41 @@
           "stargazers_count": 300
         },
         {
+          "full_name": "MantakaMahir/gotiq-harness",
+          "default_branch": "main",
+          "html_url": "https://github.com/MantakaMahir/gotiq-harness",
+          "stargazers_count": 8
+        },
+        {
+          "full_name": "0xRadikal/Free-v2ray-Configs",
+          "default_branch": "main",
+          "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
+          "stargazers_count": 1042
+        },
+        {
           "full_name": "igareck/vpn-configs-for-russia",
           "default_branch": "main",
           "html_url": "https://github.com/igareck/vpn-configs-for-russia",
-          "stargazers_count": 10167
+          "stargazers_count": 10180
         }
       ]
     },
     {
       "query": "mihomo nodes share in:name,description,readme stars:>5",
-      "total_count": 361,
-      "accepted_count": 1,
+      "total_count": 364,
+      "accepted_count": 2,
       "accepted_repos": [
+        {
+          "full_name": "Aethersailor/Custom_OpenClash_Rules",
+          "default_branch": "main",
+          "html_url": "https://github.com/Aethersailor/Custom_OpenClash_Rules",
+          "stargazers_count": 6955
+        },
         {
           "full_name": "Au1rxx/free-vpn-subscriptions",
           "default_branch": "main",
           "html_url": "https://github.com/Au1rxx/free-vpn-subscriptions",
-          "stargazers_count": 1346
+          "stargazers_count": 1354
         }
       ]
     }
@@ -122,185 +170,17 @@
   "code_search": [
     {
       "query": "\"proxies:\" \"type: vless\" extension:yaml",
-      "total_count": 7056,
-      "accepted_count": 10,
-      "accepted_sources": [
-        {
-          "full_name": "changfengoss/pub",
-          "path": "20251226/goop233.yaml",
-          "raw_url": "https://raw.githubusercontent.com/changfengoss/pub/main/20251226/goop233.yaml",
-          "html_url": "https://github.com/changfengoss/pub/blob/1d5bc09b46076fdbfe2aa3611eb383d0d331ee60/20251226/goop233.yaml"
-        },
-        {
-          "full_name": "changfengoss/pub",
-          "path": "20251226/z8ejep6.yaml",
-          "raw_url": "https://raw.githubusercontent.com/changfengoss/pub/main/20251226/z8ejep6.yaml",
-          "html_url": "https://github.com/changfengoss/pub/blob/1d5bc09b46076fdbfe2aa3611eb383d0d331ee60/20251226/z8ejep6.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/01-29.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/01-29.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/01-29.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/10-25.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/10-25.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/10-25.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/01-25.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/01-25.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/01-25.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/10-06.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/10-06.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/10-06.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/10-18.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/10-18.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/10-18.yaml"
-        },
-        {
-          "full_name": "dalazhi/v2ray",
-          "path": "dalazhi1.yaml",
-          "raw_url": "https://raw.githubusercontent.com/dalazhi/v2ray/main/dalazhi1.yaml",
-          "html_url": "https://github.com/dalazhi/v2ray/blob/b7023391076caf8fd63f428f62e40ea8c2824a16/dalazhi1.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/01-10.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/01-10.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/01-10.yaml"
-        },
-        {
-          "full_name": "ASTRACAT2022/VPN-FREE-astra.net-V1",
-          "path": "baseCrsah.yaml",
-          "raw_url": "https://raw.githubusercontent.com/ASTRACAT2022/VPN-FREE-astra.net-V1/main/baseCrsah.yaml",
-          "html_url": "https://github.com/ASTRACAT2022/VPN-FREE-astra.net-V1/blob/d8936f8e894e39eb2ea1f2a3c019ba9a8b2da922/baseCrsah.yaml"
-        }
-      ]
+      "total_count": 0,
+      "accepted_count": 0,
+      "accepted_sources": [],
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "query": "\"proxies:\" \"type: vmess\" extension:yaml",
-      "total_count": 7408,
-      "accepted_count": 18,
-      "accepted_sources": [
-        {
-          "full_name": "wandou911/ssr",
-          "path": "clash.yaml",
-          "raw_url": "https://raw.githubusercontent.com/wandou911/ssr/main/clash.yaml",
-          "html_url": "https://github.com/wandou911/ssr/blob/2de141dd45d28f95a395f4296139958f1b9ff0e3/clash.yaml"
-        },
-        {
-          "full_name": "vxiaov/free_proxy_ss",
-          "path": "config.yaml",
-          "raw_url": "https://raw.githubusercontent.com/vxiaov/free_proxy_ss/main/config.yaml",
-          "html_url": "https://github.com/vxiaov/free_proxy_ss/blob/b0ead74ad5d1a47575bb5c06ada761437960ffc0/config.yaml"
-        },
-        {
-          "full_name": "snapei/clash-pro-rules",
-          "path": "config.yaml",
-          "raw_url": "https://raw.githubusercontent.com/snapei/clash-pro-rules/main/config.yaml",
-          "html_url": "https://github.com/snapei/clash-pro-rules/blob/9a98c1201ee45662e227480399707bb18a436544/config.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/06-12.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/06-12.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/06-12.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/10-13.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/10-13.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/10-13.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2025/11-27.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2025/11-27.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2025/11-27.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/09-27.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/09-27.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/09-27.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2025/12-09.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2025/12-09.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2025/12-09.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2025/11-05.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2025/11-05.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2025/11-05.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2025/11-21.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2025/11-21.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2025/11-21.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2025/12-04.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2025/12-04.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2025/12-04.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2025/11-07.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2025/11-07.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2025/11-07.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/06-08.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/06-08.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/06-08.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/04-26.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/04-26.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/04-26.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/03-13.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/03-13.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/03-13.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2026/07-17.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2026/07-17.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2026/07-17.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2025/12-31.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2025/12-31.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2025/12-31.yaml"
-        },
-        {
-          "full_name": "go4sharing/sub",
-          "path": "2025/12-24.yaml",
-          "raw_url": "https://raw.githubusercontent.com/go4sharing/sub/main/2025/12-24.yaml",
-          "html_url": "https://github.com/go4sharing/sub/blob/98a1e7399cf8635416caac5056cdeb6082caae10/2025/12-24.yaml"
-        }
-      ]
+      "total_count": 0,
+      "accepted_count": 0,
+      "accepted_sources": [],
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "query": "\"proxies:\" \"type: trojan\" extension:yaml",
