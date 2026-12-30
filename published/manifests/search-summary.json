@@ -1,114 +1,144 @@
 {
-  "updated_at": "2026-12-29T09:29:31.512676+00:00",
+  "updated_at": "2026-12-30T09:17:08.835775+00:00",
   "queries_file": "config/search_queries.yaml",
-  "discovered_repo_count": 10,
-  "discovered_source_count": 9,
+  "discovered_repo_count": 13,
+  "discovered_source_count": 0,
   "output_repo_file": "published/manifests/search-discovered-repos.txt",
   "output_source_file": "published/manifests/search-discovered-source-urls.txt",
   "repository_search": [
     {
       "query": "clash mihomo subscription in:name,description,readme stars:>10",
       "total_count": 385,
+      "accepted_count": 6,
+      "accepted_repos": [
+        {
+          "full_name": "0xRadikal/Free-Telegram-Proxy",
+          "default_branch": "main",
+          "html_url": "https://github.com/0xRadikal/Free-Telegram-Proxy",
+          "stargazers_count": 302
+        },
+        {
+          "full_name": "0xRadikal/Free-v2ray-Configs",
+          "default_branch": "main",
+          "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
+          "stargazers_count": 1064
+        },
+        {
+          "full_name": "igareck/vpn-configs-for-russia",
+          "default_branch": "main",
+          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
+          "stargazers_count": 10221
+        },
+        {
+          "full_name": "zhuhaiuk/free-nodes",
+          "default_branch": "main",
+          "html_url": "https://github.com/zhuhaiuk/free-nodes",
+          "stargazers_count": 660
+        },
+        {
+          "full_name": "imzyb/MiSub",
+          "default_branch": "main",
+          "html_url": "https://github.com/imzyb/MiSub",
+          "stargazers_count": 2747
+        },
+        {
+          "full_name": "OpenNetCN/clash",
+          "default_branch": "main",
+          "html_url": "https://github.com/OpenNetCN/clash",
+          "stargazers_count": 704
+        }
+      ]
+    },
+    {
+      "query": "v2ray subscribe clash in:name,description,readme stars:>10",
+      "total_count": 112,
+      "accepted_count": 6,
+      "accepted_repos": [
+        {
+          "full_name": "0xRadikal/Free-v2ray-Configs",
+          "default_branch": "main",
+          "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
+          "stargazers_count": 1064
+        },
+        {
+          "full_name": "igareck/vpn-configs-for-russia",
+          "default_branch": "main",
+          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
+          "stargazers_count": 10221
+        },
+        {
+          "full_name": "OpenNetCN/clash",
+          "default_branch": "main",
+          "html_url": "https://github.com/OpenNetCN/clash",
+          "stargazers_count": 704
+        },
+        {
+          "full_name": "KJGX66F/FreeNodePanel",
+          "default_branch": "main",
+          "html_url": "https://github.com/KJGX66F/FreeNodePanel",
+          "stargazers_count": 586
+        },
+        {
+          "full_name": "NiREvil/vless",
+          "default_branch": "main",
+          "html_url": "https://github.com/NiREvil/vless",
+          "stargazers_count": 1412
+        },
+        {
+          "full_name": "LeilaoMi/AutoMergePublicNodes-Optimized",
+          "default_branch": "main",
+          "html_url": "https://github.com/LeilaoMi/AutoMergePublicNodes-Optimized",
+          "stargazers_count": 65
+        }
+      ]
+    },
+    {
+      "query": "proxy pool clash in:name,description,readme stars:>5",
+      "total_count": 561,
       "accepted_count": 3,
       "accepted_repos": [
         {
           "full_name": "0xRadikal/Free-Telegram-Proxy",
           "default_branch": "main",
           "html_url": "https://github.com/0xRadikal/Free-Telegram-Proxy",
-          "stargazers_count": 301
+          "stargazers_count": 302
         },
         {
-          "full_name": "OpenNetCN/clash",
+          "full_name": "artguru-tech-team/factory-oss",
           "default_branch": "main",
-          "html_url": "https://github.com/OpenNetCN/clash",
-          "stargazers_count": 702
-        },
-        {
-          "full_name": "ykandbl/ClashBox-Enhanced",
-          "default_branch": "public-main",
-          "html_url": "https://github.com/ykandbl/ClashBox-Enhanced",
-          "stargazers_count": 25
-        }
-      ]
-    },
-    {
-      "query": "v2ray subscribe clash in:name,description,readme stars:>10",
-      "total_count": 111,
-      "accepted_count": 6,
-      "accepted_repos": [
-        {
-          "full_name": "OpenNetCN/clash",
-          "default_branch": "main",
-          "html_url": "https://github.com/OpenNetCN/clash",
-          "stargazers_count": 702
+          "html_url": "https://github.com/artguru-tech-team/factory-oss",
+          "stargazers_count": 26
         },
         {
           "full_name": "0xRadikal/Free-v2ray-Configs",
           "default_branch": "main",
           "html_url": "https://github.com/0xRadikal/Free-v2ray-Configs",
-          "stargazers_count": 1057
-        },
-        {
-          "full_name": "igareck/vpn-configs-for-russia",
-          "default_branch": "main",
-          "html_url": "https://github.com/igareck/vpn-configs-for-russia",
-          "stargazers_count": 10217
-        },
-        {
-          "full_name": "passionsu-su/free-nodes",
-          "default_branch": "main",
-          "html_url": "https://github.com/passionsu-su/free-nodes",
-          "stargazers_count": 46
-        },
-        {
-          "full_name": "mahdibland/V2RayAggregator",
-          "default_branch": "master",
-          "html_url": "https://github.com/mahdibland/V2RayAggregator",
-          "stargazers_count": 4072
-        },
-        {
-          "full_name": "yy1588133/proxy-pool",
-          "default_branch": "main",
-          "html_url": "https://github.com/yy1588133/proxy-pool",
-          "stargazers_count": 91
-        }
-      ]
-    },
-    {
-      "query": "proxy pool clash in:name,description,readme stars:>5",
-      "total_count": 556,
-      "accepted_count": 2,
-      "accepted_repos": [
-        {
-          "full_name": "0xRadikal/Free-Telegram-Proxy",
-          "default_branch": "main",
-          "html_url": "https://github.com/0xRadikal/Free-Telegram-Proxy",
-          "stargazers_count": 301
-        },
-        {
-          "full_name": "ProtossBlaster/leapmotor-mate",
-          "default_branch": "main",
-          "html_url": "https://github.com/ProtossBlaster/leapmotor-mate",
-          "stargazers_count": 162
+          "stargazers_count": 1064
         }
       ]
     },
     {
       "query": "mihomo nodes share in:name,description,readme stars:>5",
-      "total_count": 369,
-      "accepted_count": 2,
+      "total_count": 372,
+      "accepted_count": 3,
       "accepted_repos": [
         {
-          "full_name": "rust-proxy/wind",
+          "full_name": "csswork/Caral",
           "default_branch": "main",
-          "html_url": "https://github.com/rust-proxy/wind",
-          "stargazers_count": 6
+          "html_url": "https://github.com/csswork/Caral",
+          "stargazers_count": 9
         },
         {
-          "full_name": "ykandbl/ClashBox-Enhanced",
-          "default_branch": "public-main",
-          "html_url": "https://github.com/ykandbl/ClashBox-Enhanced",
-          "stargazers_count": 25
+          "full_name": "OSSDrop/OSSDrop",
+          "default_branch": "main",
+          "html_url": "https://github.com/OSSDrop/OSSDrop",
+          "stargazers_count": 115
+        },
+        {
+          "full_name": "VOD-Studio/ArkClash",
+          "default_branch": "main",
+          "html_url": "https://github.com/VOD-Studio/ArkClash",
+          "stargazers_count": 201
         }
       ]
     }
@@ -158,64 +188,10 @@
     },
     {
       "query": "\"ss://\" extension:txt",
-      "total_count": 152576,
-      "accepted_count": 9,
-      "accepted_sources": [
-        {
-          "full_name": "freeVpnMan/abc-configs-free-vpn-proxy",
-          "path": "llms.txt",
-          "raw_url": "https://raw.githubusercontent.com/freeVpnMan/abc-configs-free-vpn-proxy/main/llms.txt",
-          "html_url": "https://github.com/freeVpnMan/abc-configs-free-vpn-proxy/blob/d86222eb6217d749fdc879bd6f2a4d82403db59f/llms.txt"
-        },
-        {
-          "full_name": "vxiaov/free_proxies",
-          "path": "links.txt",
-          "raw_url": "https://raw.githubusercontent.com/vxiaov/free_proxies/main/links.txt",
-          "html_url": "https://github.com/vxiaov/free_proxies/blob/e1bdf1464f27b6a67b67c7257665e2abdd7d582e/links.txt"
-        },
-        {
-          "full_name": "chason8090/ss_vpn",
-          "path": "run_ss.txt",
-          "raw_url": "https://raw.githubusercontent.com/chason8090/ss_vpn/main/run_ss.txt",
-          "html_url": "https://github.com/chason8090/ss_vpn/blob/f5c9fa04ea375102e3ce6ad77d55b4ee9d4c0c10/run_ss.txt"
-        },
-        {
-          "full_name": "SCXSVIP/Clash",
-          "path": "SSVpn.txt",
-          "raw_url": "https://raw.githubusercontent.com/SCXSVIP/Clash/main/SSVpn.txt",
-          "html_url": "https://github.com/SCXSVIP/Clash/blob/abe4da40ab0c4fb8345c9259d118300581f211d7/SSVpn.txt"
-        },
-        {
-          "full_name": "Argh73/VpnConfigCollector",
-          "path": "Sub707.txt",
-          "raw_url": "https://raw.githubusercontent.com/Argh73/VpnConfigCollector/main/Sub707.txt",
-          "html_url": "https://github.com/Argh73/VpnConfigCollector/blob/4753d82c4cb95ee08e77be713659278d866c2fb8/Sub707.txt"
-        },
-        {
-          "full_name": "ndsphonemy/proxy-sub",
-          "path": "tmp2.txt",
-          "raw_url": "https://raw.githubusercontent.com/ndsphonemy/proxy-sub/main/tmp2.txt",
-          "html_url": "https://github.com/ndsphonemy/proxy-sub/blob/83bd19a0cde2bafa23f76a490bbc3bf22d44de13/tmp2.txt"
-        },
-        {
-          "full_name": "Saviorhoss/V2ray2",
-          "path": "ss.txt",
-          "raw_url": "https://raw.githubusercontent.com/Saviorhoss/V2ray2/main/ss.txt",
-          "html_url": "https://github.com/Saviorhoss/V2ray2/blob/dbb72f8ab0c06fd5bf98d639789b07c818770ee3/ss.txt"
-        },
-        {
-          "full_name": "missuo/bypass",
-          "path": "llms.txt",
-          "raw_url": "https://raw.githubusercontent.com/missuo/bypass/main/llms.txt",
-          "html_url": "https://github.com/missuo/bypass/blob/4b5d756a50a3296cf3bb0e096f05cf40208c2412/llms.txt"
-        },
-        {
-          "full_name": "wangzhenjjcn/ssr-address-free",
-          "path": "ss.txt",
-          "raw_url": "https://raw.githubusercontent.com/wangzhenjjcn/ssr-address-free/main/ss.txt",
-          "html_url": "https://github.com/wangzhenjjcn/ssr-address-free/blob/9f2abde5a7e3ad087f9b179c1eb21b2b638d3129/ss.txt"
-        }
-      ]
+      "total_count": 0,
+      "accepted_count": 0,
+      "accepted_sources": [],
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ]
 }
