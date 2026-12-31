@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T09:20:01.727800+00:00",
+  "updated_at": "2026-12-31T09:24:54.346077+00:00",
   "seed_repo_files": [
     "config/github_seed_repos.txt",
     "published/manifests/search-discovered-repos.txt"
   ],
   "patterns_file": "config/discovery_patterns.yaml",
-  "discovered_source_count": 285,
+  "discovered_source_count": 296,
   "discovered_sources_file": "published/manifests/discovered-source-urls.txt",
   "repos": [
     {
@@ -33,7 +33,7 @@
       "ref": "master",
       "tree_truncated": false,
       "candidate_file_count": 52,
-      "accepted_source_count": 27,
+      "accepted_source_count": 30,
       "accepted_sources": [
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml",
@@ -56,10 +56,13 @@
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_JP.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_JP.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_KR.meta.yml",
+        "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_KR.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_SE.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_SE.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_SG.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_SG.yml",
+        "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_TW.meta.yml",
+        "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_TW.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_US.meta.yml",
         "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/snippets/nodes_US.yml"
       ],
@@ -121,10 +124,6 @@
           "reason": "content_not_matching"
         },
         {
-          "path": "snippets/nodes_KR.yml",
-          "reason": "content_not_matching"
-        },
-        {
           "path": "snippets/nodes_RU.meta.yml",
           "reason": "content_not_matching"
         },
@@ -133,15 +132,19 @@
           "reason": "content_not_matching"
         },
         {
-          "path": "snippets/nodes_TW.meta.yml",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "snippets/nodes_TW.yml",
-          "reason": "content_not_matching"
-        },
-        {
           "path": "snippets/nodes_redir.meta.yml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "snippets/nodes_redir.yml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "snippets/proxy.yml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "snippets/region.yml",
           "reason": "content_not_matching"
         }
       ]
@@ -450,7 +453,7 @@
       "ref": "master",
       "tree_truncated": false,
       "candidate_file_count": 53,
-      "accepted_source_count": 27,
+      "accepted_source_count": 30,
       "accepted_sources": [
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/list.yml",
@@ -473,10 +476,13 @@
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_JP.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_JP.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_KR.meta.yml",
+        "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_KR.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_SE.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_SE.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_SG.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_SG.yml",
+        "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_TW.meta.yml",
+        "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_TW.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_US.meta.yml",
         "https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/master/snippets/nodes_US.yml"
       ],
@@ -542,10 +548,6 @@
           "reason": "content_not_matching"
         },
         {
-          "path": "snippets/nodes_KR.yml",
-          "reason": "content_not_matching"
-        },
-        {
           "path": "snippets/nodes_RU.meta.yml",
           "reason": "content_not_matching"
         },
@@ -554,11 +556,15 @@
           "reason": "content_not_matching"
         },
         {
-          "path": "snippets/nodes_TW.meta.yml",
+          "path": "snippets/nodes_redir.meta.yml",
           "reason": "content_not_matching"
         },
         {
-          "path": "snippets/nodes_TW.yml",
+          "path": "snippets/nodes_redir.yml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "snippets/proxy.yml",
           "reason": "content_not_matching"
         }
       ]
@@ -718,6 +724,152 @@
       ]
     },
     {
+      "seed_repo": "OpenNetCN/clash",
+      "ref": "main",
+      "tree_truncated": false,
+      "candidate_file_count": 2,
+      "accepted_source_count": 0,
+      "accepted_sources": [],
+      "sample_rejections": [
+        {
+          "path": "README.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "daily-news.md",
+          "reason": "content_not_matching"
+        }
+      ]
+    },
+    {
+      "seed_repo": "XiaoM-OVO/Mihomo-Toolkit",
+      "ref": "main",
+      "tree_truncated": false,
+      "candidate_file_count": 23,
+      "accepted_source_count": 0,
+      "accepted_sources": [],
+      "sample_rejections": [
+        {
+          "path": "README.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "config.example.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docker-compose.yml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/ARCHITECTURE.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/CONFIGURATION.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/DEFAULTS.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/MULTI_TENANT.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/NAMING_GRAMMAR.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/README.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/ROADMAP.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/cli.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/faq.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/history/debt-resolved.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/history/implementation-convergence.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/history/m3-early-completions.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/history/m3-spec.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/history/m3b-implementation.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/history/milestones-v2-alpha-beta.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/history/multi-tenant-phase1.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/history/multi-tenant-phase2.md",
+          "reason": "content_not_matching"
+        }
+      ]
+    },
+    {
+      "seed_repo": "nicobailon/pi-web-access",
+      "ref": "main",
+      "tree_truncated": false,
+      "candidate_file_count": 7,
+      "accepted_source_count": 0,
+      "accepted_sources": [],
+      "sample_rejections": [
+        {
+          "path": "CONTRIBUTING.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "README.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "SECURITY.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "VISION.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/custom-providers.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/field-extract.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/offtopic-judge.md",
+          "reason": "content_not_matching"
+        }
+      ]
+    },
+    {
       "seed_repo": "0xRadikal/Free-v2ray-Configs",
       "ref": "main",
       "tree_truncated": false,
@@ -805,11 +957,142 @@
           "reason": "content_not_matching"
         },
         {
-          "path": "Countries/Czechia.txt",
+          "path": "Countries/Cyprus.txt",
           "reason": "content_not_matching"
         },
         {
-          "path": "Countries/Denmark.txt",
+          "path": "Countries/Czechia.txt",
+          "reason": "content_not_matching"
+        }
+      ]
+    },
+    {
+      "seed_repo": "XTLS/libXray",
+      "ref": "main",
+      "tree_truncated": false,
+      "candidate_file_count": 6,
+      "accepted_source_count": 0,
+      "accepted_sources": [],
+      "sample_rejections": [
+        {
+          "path": "AGENTS.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "README.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/agents/domain.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/agents/issue-tracker.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/agents/triage-labels.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "readme/README.zh_CN.md",
+          "reason": "content_not_matching"
+        }
+      ]
+    },
+    {
+      "seed_repo": "libnyanpasu/clash-nyanpasu",
+      "ref": "main",
+      "tree_truncated": false,
+      "candidate_file_count": 120,
+      "accepted_source_count": 6,
+      "accepted_sources": [
+        "https://raw.githubusercontent.com/libnyanpasu/clash-nyanpasu/main/backend/nyanpasu-config/src/runtime/executor/tests/fixtures/parity_merged_expected.yaml",
+        "https://raw.githubusercontent.com/libnyanpasu/clash-nyanpasu/main/backend/nyanpasu-config/src/runtime/executor/tests/fixtures/parity_single_expected.yaml",
+        "https://raw.githubusercontent.com/libnyanpasu/clash-nyanpasu/main/backend/nyanpasu-config/src/runtime/executor/tests/fixtures/sub_a.yaml",
+        "https://raw.githubusercontent.com/libnyanpasu/clash-nyanpasu/main/backend/nyanpasu-config/src/runtime/executor/tests/fixtures/sub_b.yaml",
+        "https://raw.githubusercontent.com/libnyanpasu/clash-nyanpasu/main/backend/nyanpasu-profile-transform/src/runtime_builder/fixtures/golden/composition_global_chain.yaml",
+        "https://raw.githubusercontent.com/libnyanpasu/clash-nyanpasu/main/backend/tauri/tests/sample_clash_config.yaml"
+      ],
+      "sample_rejections": [
+        {
+          "path": ".agents/skills/m3-expressive-ui/SKILL.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".agents/skills/m3-expressive-ui/references/android17-and-adaptive.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".agents/skills/m3-expressive-ui/references/components.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".agents/skills/m3-expressive-ui/references/nyanpasu-web-mapping.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".agents/skills/m3-expressive-ui/references/tokens.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".agents/skills/modern-web-guidance/NOTICE.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".agents/skills/modern-web-guidance/SKILL.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".plumber.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": ".serena/project.yml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "AGENTS.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "CLAUDE.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "CODE_OF_CONDUCT.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "CODE_OF_CONDUCT_zh.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "README.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "UPDATELOG.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "backend/fake-core/DESIGN.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "backend/fake-core/README.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "backend/nyanpasu-config/src/runtime/executor/tests/fixtures/build_groups.yaml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "backend/nyanpasu-config/src/runtime/executor/tests/fixtures/global_fix.yaml",
           "reason": "content_not_matching"
         }
       ]
@@ -928,173 +1211,29 @@
       ]
     },
     {
-      "seed_repo": "zhuhaiuk/free-nodes",
+      "seed_repo": "zhulinghuanyu/Subscribe",
       "ref": "main",
       "tree_truncated": false,
-      "candidate_file_count": 11,
-      "accepted_source_count": 3,
+      "candidate_file_count": 5,
+      "accepted_source_count": 1,
       "accepted_sources": [
-        "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml",
-        "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_clash_config.yaml",
-        "https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/extra_nodes.txt"
+        "https://raw.githubusercontent.com/zhulinghuanyu/Subscribe/main/clash.yaml"
       ],
       "sample_rejections": [
         {
-          "path": "DESIGN.md",
-          "reason": "content_not_matching"
-        },
-        {
           "path": "README.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/seo-automation.md",
+          "path": "links.txt",
           "reason": "content_not_matching"
         },
         {
-          "path": "llms.txt",
+          "path": "requirements.txt",
           "reason": "content_not_matching"
         },
         {
-          "path": "nodes.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "reports/seo-autopilot-latest.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "reports/seo-ranking-latest.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "robots.txt",
-          "reason": "content_not_matching"
-        }
-      ]
-    },
-    {
-      "seed_repo": "imzyb/MiSub",
-      "ref": "main",
-      "tree_truncated": false,
-      "candidate_file_count": 27,
-      "accepted_source_count": 0,
-      "accepted_sources": [],
-      "sample_rejections": [
-        {
-          "path": "README-tr.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "README-zh.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "README.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/CRON_DASHBOARD_GUIDE.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/DEVELOPMENT_STANDARDS.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/FUNCTIONAL_LOGIC_REPORT.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/MIGRATION_GUIDE.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/OPERATOR_CHAIN_GUIDE.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/PROJECT_STRUCTURE.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/README.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/TECHNICAL_DETAILS.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/UPGRADE_V2.5.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/api-routes.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/architecture.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/codebase-review.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/data-model.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/examples/custom-rules-template.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/external-management-api-usage.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/external-management-api.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/external-management-api.openapi.yaml",
-          "reason": "content_not_matching"
-        }
-      ]
-    },
-    {
-      "seed_repo": "OpenNetCN/clash",
-      "ref": "main",
-      "tree_truncated": false,
-      "candidate_file_count": 2,
-      "accepted_source_count": 0,
-      "accepted_sources": [],
-      "sample_rejections": [
-        {
-          "path": "README.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "daily-news.md",
-          "reason": "content_not_matching"
-        }
-      ]
-    },
-    {
-      "seed_repo": "KJGX66F/FreeNodePanel",
-      "ref": "main",
-      "tree_truncated": false,
-      "candidate_file_count": 2,
-      "accepted_source_count": 0,
-      "accepted_sources": [],
-      "sample_rejections": [
-        {
-          "path": "README.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "使用说明.txt",
+          "path": "v2ray.txt",
           "reason": "content_not_matching"
         }
       ]
@@ -1199,12 +1338,11 @@
       "seed_repo": "LeilaoMi/AutoMergePublicNodes-Optimized",
       "ref": "main",
       "tree_truncated": false,
-      "candidate_file_count": 51,
-      "accepted_source_count": 8,
+      "candidate_file_count": 46,
+      "accepted_source_count": 7,
       "accepted_sources": [
         "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_protocol/global_vless.txt",
         "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_protocol/verified_vless.txt",
-        "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_region/%E6%96%B0%E5%8A%A0%E5%9D%A1.txt",
         "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_region/%E6%97%A5%E6%9C%AC.txt",
         "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/by_region/%E8%8B%B1%E5%9B%BD.txt",
         "https://raw.githubusercontent.com/LeilaoMi/AutoMergePublicNodes-Optimized/main/output/global.yaml",
@@ -1265,19 +1403,11 @@
           "reason": "content_not_matching"
         },
         {
-          "path": "output/by_protocol/global_hysteria2.txt",
-          "reason": "content_not_matching"
-        },
-        {
           "path": "output/by_protocol/global_shadowsocks.txt",
           "reason": "content_not_matching"
         },
         {
           "path": "output/by_protocol/verified_http.txt",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "output/by_protocol/verified_shadowsocks.txt",
           "reason": "content_not_matching"
         },
         {
@@ -1291,23 +1421,165 @@
         {
           "path": "output/by_region/墨西哥.txt",
           "reason": "content_not_matching"
+        },
+        {
+          "path": "output/by_region/美国.txt",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "output/by_region/香港.txt",
+          "reason": "content_not_matching"
         }
       ]
     },
     {
-      "seed_repo": "artguru-tech-team/factory-oss",
+      "seed_repo": "bzfq21/proxy-singbox",
       "ref": "main",
       "tree_truncated": false,
-      "candidate_file_count": 50,
+      "candidate_file_count": 3,
+      "accepted_source_count": 1,
+      "accepted_sources": [
+        "https://raw.githubusercontent.com/bzfq21/proxy-singbox/main/proxies.yaml"
+      ],
+      "sample_rejections": [
+        {
+          "path": "README.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "templates/README.md",
+          "reason": "content_not_matching"
+        }
+      ]
+    },
+    {
+      "seed_repo": "yy1588133/proxy-pool",
+      "ref": "main",
+      "tree_truncated": false,
+      "candidate_file_count": 3,
+      "accepted_source_count": 1,
+      "accepted_sources": [
+        "https://raw.githubusercontent.com/yy1588133/proxy-pool/main/clash.yaml"
+      ],
+      "sample_rejections": [
+        {
+          "path": "README.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "v2ray.txt",
+          "reason": "content_not_matching"
+        }
+      ]
+    },
+    {
+      "seed_repo": "ProtossBlaster/leapmotor-mate",
+      "ref": "main",
+      "tree_truncated": false,
+      "candidate_file_count": 120,
       "accepted_source_count": 0,
       "accepted_sources": [],
       "sample_rejections": [
         {
-          "path": ".impeccable/surfaces/factory-html.md",
+          "path": "README.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "CONTRIBUTING.md",
+          "path": "docker-compose.yml",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/BENUTZERHANDBUCH-DE.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/BETA-TO-OFFICIAL.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/CAPABILITY-PROFILE.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/CHINA-API-RESEARCH.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/DOCKERHUB.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/EVCC.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/MANUAL-DE-USUARIO-ES.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/MANUALE-UTENTE-IT.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/MANUEL-UTILISATEUR-FR.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/MIGRATION-4.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/USER-MANUAL-EN.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/releases/v3.15.10.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/releases/v3.15.11.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/releases/v3.15.12.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/releases/v3.15.13.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/releases/v3.15.14.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/releases/v3.15.15.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "docs/releases/v3.15.16.md",
+          "reason": "content_not_matching"
+        }
+      ]
+    },
+    {
+      "seed_repo": "rumpelpalmour757-lgtm/cross-platform-privacy-environment-kit",
+      "ref": "main",
+      "tree_truncated": false,
+      "candidate_file_count": 26,
+      "accepted_source_count": 0,
+      "accepted_sources": [],
+      "sample_rejections": [
+        {
+          "path": "AUTO-UPDATE.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "CLAUDE-PROXY-OPTIMIZATION-GUIDE.md",
+          "reason": "content_not_matching"
+        },
+        {
+          "path": "PRIVACY-CHECKLIST.md",
           "reason": "content_not_matching"
         },
         {
@@ -1315,85 +1587,81 @@
           "reason": "content_not_matching"
         },
         {
-          "path": "agents/factory-builder.md",
+          "path": "RECOVERY.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "agents/factory-design-reviewer.md",
+          "path": "THIRD-PARTY-NOTICES.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "agents/factory-prototyper.md",
+          "path": "WINDOWS-KILL-SWITCH.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "agents/factory-reviewer.md",
+          "path": "claude-doh-domains.txt",
           "reason": "content_not_matching"
         },
         {
-          "path": "agents/factory-simplifier.md",
+          "path": "docs/CLAUDE-PRIVACY-REVIEW.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "agents/factory-triage.md",
+          "path": "docs/CLIENT-BOUNDARY-AND-LEAK-REPORT.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "deploy/collector-crontab.txt",
+          "path": "docs/releases/v0.4.0.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "deploy/crontab.txt",
+          "path": "docs/releases/v0.4.1.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/CRONS.md",
+          "path": "docs/releases/v0.4.2.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/DATA.md",
+          "path": "docs/releases/v0.4.3.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/DECISIONS.md",
+          "path": "docs/releases/v0.4.4.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/DESIGN.md",
+          "path": "docs/releases/v0.4.5.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/INSTANCES.md",
+          "path": "docs/releases/v0.5.0.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/PRODUCT.md",
+          "path": "docs/releases/v0.6.0.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/adr/0001-t3-read-only-agent-registry.md",
+          "path": "docs/releases/v0.6.1.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/adr/0002-dual-path-dashboard-auth.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": "docs/adr/0003-outbox-webhook-agent-relay.md",
+          "path": "docs/releases/v0.7.0.md",
           "reason": "content_not_matching"
         }
       ]
     },
     {
-      "seed_repo": "csswork/Caral",
+      "seed_repo": "makelifeasier/Clash-Kill-Switch-SuperPower",
       "ref": "main",
       "tree_truncated": false,
-      "candidate_file_count": 12,
+      "candidate_file_count": 32,
       "accepted_source_count": 0,
       "accepted_sources": [],
       "sample_rejections": [
         {
-          "path": "AGENTS.md",
+          "path": "PRIVACY.md",
           "reason": "content_not_matching"
         },
         {
@@ -1405,151 +1673,71 @@
           "reason": "content_not_matching"
         },
         {
-          "path": "apps/windows/Caral.Core.Tests/obj/Release/net10.0/Caral.Core.Tests.csproj.FileListAbsolute.txt",
+          "path": "SECURITY-ARCHITECTURE.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "apps/windows/Caral.Core/obj/Debug/net10.0/Caral.Core.csproj.FileListAbsolute.txt",
+          "path": "SECURITY.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "apps/windows/Caral.Core/obj/Release/net10.0/Caral.Core.csproj.FileListAbsolute.txt",
+          "path": "SIGNING.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "apps/windows/Caral/Assets/Fonts/README.md",
+          "path": "core/MIHOMO-NOTICE.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/android-port.md",
+          "path": "core/UPDATES.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/guide/smart-routing.md",
+          "path": "docs/acceptance/v1.8.0.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/guide/smart-routing.zh-CN.md",
+          "path": "docs/acceptance/v1.8.0.zh-CN.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/smart-routing.md",
+          "path": "docs/acceptance/v1.9.0.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "docs/windows-port.md",
-          "reason": "content_not_matching"
-        }
-      ]
-    },
-    {
-      "seed_repo": "OSSDrop/OSSDrop",
-      "ref": "main",
-      "tree_truncated": false,
-      "candidate_file_count": 3,
-      "accepted_source_count": 0,
-      "accepted_sources": [],
-      "sample_rejections": [
-        {
-          "path": "CONTRIBUTING.md",
+          "path": "docs/acceptance/v1.9.0.zh-CN.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "README.md",
+          "path": "docs/acceptance/v2.0.0.md",
           "reason": "content_not_matching"
         },
         {
-          "path": "llms.txt",
-          "reason": "content_not_matching"
-        }
-      ]
-    },
-    {
-      "seed_repo": "VOD-Studio/ArkClash",
-      "ref": "main",
-      "tree_truncated": false,
-      "candidate_file_count": 120,
-      "accepted_source_count": 0,
-      "accepted_sources": [],
-      "sample_rejections": [
-        {
-          "path": ".agents/skills/deveco-cli/SKILL.md",
+          "path": "docs/acceptance/v2.0.0.zh-CN.md",
           "reason": "content_not_matching"
         },
         {
-          "path": ".agents/skills/hmos-arkui-develop-skill/SKILL.md",
+          "path": "docs/acceptance/v2.0.1.md",
           "reason": "content_not_matching"
         },
         {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/01-layout.md",
+          "path": "docs/acceptance/v2.0.1.zh-CN.md",
           "reason": "content_not_matching"
         },
         {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/02-basic-components.md",
+          "path": "formal/README.md",
           "reason": "content_not_matching"
         },
         {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/03-data-display.md",
+          "path": "installer/Recovery.md",
           "reason": "content_not_matching"
         },
         {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/04-selectors.md",
+          "path": "installer/使用与应急恢复.md",
           "reason": "content_not_matching"
         },
         {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/05-media.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/06-advanced.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/07-security.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/08-state-decorators.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/09-animation.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/10-gesture.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/11-dialog-menu.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/12-navigation.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/13-rendering.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/14-extension.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/15-theme-style.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/16-enums.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/17-resources.md",
-          "reason": "content_not_matching"
-        },
-        {
-          "path": ".agents/skills/hmos-arkui-develop-skill/references/quick-apis/18-error-code.md",
+          "path": "release/PRIVACY-NOTICE.md",
           "reason": "content_not_matching"
         }
       ]
